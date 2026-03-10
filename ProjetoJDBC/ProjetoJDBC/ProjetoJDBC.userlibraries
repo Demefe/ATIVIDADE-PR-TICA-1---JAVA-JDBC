@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eclipse-userlibraries>
+  <library name="postgresql-42.7.10" />
+  <library name="PostgreSQL">
+    <archive path="C:/Program Files/PostgreSQL" />
+  </library>
+</eclipse-userlibraries>
+
